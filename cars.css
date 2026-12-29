@@ -1,0 +1,82 @@
+#container{
+    border: 4px solid black;
+    padding-left: 40px;
+    height: 400px;
+    width: 800px;
+    padding-top: 40px;
+    margin-left: 40px;
+    background-color: black;
+}
+
+#id1{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+    display: inline-block;
+    border: 2px solid black;
+    background-image: url(https://rukmini1.flixcart.com/image/1500/1500/xif0q/vehicle-pull-along/k/n/o/toyo-ta-fortuner-die-cast-pull-back-car-sturdy-metal-model-toy-original-imahgnuwz7caefzf.jpeg?q=70);
+    background-size: cover;
+    
+}
+#id2{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoIBAIO5CI7yKxiD3mKXC6tFh1QvgCDEHhydErhcCV-sM51u77bDX8QpSG&s=10);
+      background-size:cover ;
+}#id3{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://landrover.rockar.com/media/wysiwyg/whats-new-defender/Defender_90_V8_Carpathian_Edition.jpeg);
+      background-size: cover;
+}#id4{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUEevk2rzySFxboEYGvyxz6G-lmIuu6GBD0ZOjD7bAFBiYfGT_AA_NzKw&s=10);
+      background-size: cover;
+}#id5{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://static0.topspeedimages.com/wordpress/wp-content/uploads/2023/01/mercedes-g-wagen.jpg?w=1600&h=1200&fit=crop);
+      background-size: cover;
+}#id6{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://i.pinimg.com/736x/a4/77/ea/a477eac0962da51306d06b4f5e62cf59.jpg);
+      background-size: cover;
+}#id7{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://i.pinimg.com/736x/5d/96/42/5d96428e3d6a61a67f6b0e416ebc1932.jpg);
+      background-size: cover;
+}#id8{
+    background-color: aqua;
+    height: 180px;
+    width: 180px;
+     display: inline-block;
+      border: 2px solid black;
+      background-image: url(https://i.pinimg.com/736x/11/75/35/11753591077aa8a5221e91df83dc07cf.jpg);
+      background-size: cover;
+}
+h1{
+    font-style: italic;
+    font-weight: 900;
+    text-decoration: underline;
+}
