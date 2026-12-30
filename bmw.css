@@ -1,0 +1,76 @@
+#id1{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://i.pinimg.com/736x/15/79/e4/1579e45458b39680d5cc1542dcd27ca1.jpg);
+    background-size: cover;
+}
+#id2{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://i.pinimg.com/736x/11/75/35/11753591077aa8a5221e91df83dc07cf.jpg);
+    background-size: cover;
+    
+}#id3{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPHcAKdWdAcvWJKvZqUosnymHnNqaR48HKCM60y54Pww&s=10);
+    background-size: cover;
+}#id4{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-c49N_1b8PsBJJcUz-MetUi5xgHfBesa6en991xcJpdhbHuTnPslFdgd&s=10);
+    background-size: cover;
+}#id5{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://i.pinimg.com/736x/35/d5/b2/35d5b28e54ce5277da445265f99ebf49.jpg);
+    background-size: cover;
+}#id6{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjVNDEXJcEiMbBhrEFHN0ZWimSVLMWLGKpMKe_GCVlOqL-d0gzywuJEoE&s=10);
+    background-size: cover;
+}#id7{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1gBUmFWr3HTWqrlzdM05UCBdBVx-8OAbupw1iR93Y0lX54XCniduRjqY&s=10);
+    background-size: cover;
+}#id8{
+    border: 4px solid black;
+    display: inline-block;
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRqKf5rbqBimC6uRkldixF6o-5Ztzi-mxbfTVr4mtlgPhTEjSQ1-U-oG0&s=10);
+    background-size: cover;
+}
+#container{
+    height: 430px;
+    width: 860px;
+    border: 4px solid black;
+    padding-left: 10px;
+    padding-top: 10px;
+    background-color:black ;
+    
+}
