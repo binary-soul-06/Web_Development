@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop</title>
+    <link rel="stylesheet" href="w.css">
+</head>
+<body>
+    <form>
+        <h2>Workshop Registration Form</h2><br>
+        <label>Participant Name:</label>
+        <input type="text" id="pid"><br><br>
+         <label>College Name:</label>
+        <input type="text" id="cid"><br><br>
+         <label>Email Address:</label>
+        <input type="email" id="eid"><br><br>
+         <label>Mobile No:</label>
+        <input type="text" id="mid"><br><br>
+         <label>Workshop Name:</label>
+        <select id="wid">
+           <option>Select Workshop</option>
+           <option>Web Development</option>
+           <option>Cyber Security</option>
+           <option>Artificial Intelligence</option>
+           <option>Cloud Computing</option>
+        </select><br><br>
+        <label>Participation Mode</label>
+        <input type="radio" value="online" name="g">Online
+        <input type="radio" value="offline" name="g">Offline<br><br>
+        <label>Date:</label>
+        <input type="text" id="did"><br><br>
+        <input type="button" value="submit" onclick="myfun()">
+        <input type="reset" value="clear" >
+
+
+    </form>
+    <p id="result"></p>
+    <script>
+    function myfun(){
+        let uname=document.getElementById("pid").value;
+    
+
+        let cname=document.getElementById("cid").value;
+
+        let ename=document.getElementById("eid").value;
+
+        let mname=document.getElementById("mid").value;
+
+        let wname=document.getElementById("wid").value;
+
+        let dname=document.getElementById("did").value;
+        
+        let gname=document.querySelector('input[name="g"]:checked').value;
+
+        let msg="";
+        if(gname=="online"){
+            msg="Meeting Link Will be Sent to Your Email Address.";
+        }else{
+            msg="Plese report To seminar hall 15 minutes before the start time";
+        }
+
+        document.getElementById("result").innerHTML=
+        "Participant Name:"+uname+"<br><br>"+
+        "College Name:"+cname+"<br><br>"+
+        "Email Address:"+ename+"<br><br>"+
+        "Mobile No:"+mname+"<br><br>"+
+        "Workshop Name:"+wname+"<br><br>"+
+        "date:"+dname+"<br><br>"+
+        "Participation Mode:"+gname+"<br><br>       "+
+        "Message:"+msg;
+    }
+    
+    
+    </script>
+</body>
+</html>
