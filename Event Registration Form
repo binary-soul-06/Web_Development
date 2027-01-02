@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Feedback Form</title>
+</head>
+
+<body>
+
+<form>
+
+    <h2>Event Feedback Form</h2>
+
+    <label>Participant Name:</label>
+    <input type="text" id="pid">
+    <span id="e1" style="color:red"></span>
+    <br><br>
+
+    <label>Email Address:</label>
+    <input type="text" id="eid">
+    <span id="e2" style="color:red"></span>
+    <br><br>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mid">
+    <span id="e3" style="color:red"></span>
+    <br><br>
+
+    <label>Event Attended:</label>
+    <select id="event">
+        <option value="">Select Event</option>
+        <option>Technical Event</option>
+        <option>Sports Event</option>
+        <option>Cultural Event</option>
+    </select>
+    <span id="e4" style="color:red"></span>
+    <br><br>
+
+    <label>Rating:</label>
+    <input type="radio" name="r" value="Excellent">Excellent
+    <input type="radio" name="r" value="Good">Good
+    <input type="radio" name="r" value="Average">Average
+    <span id="e5" style="color:red"></span>
+    <br><br>
+
+    <label>Comments:</label>
+    <textarea id="com"></textarea>
+    <span id="e6" style="color:red"></span>
+    <br><br>
+
+    <input type="button" value="Submit" onclick="myfun()">
+
+    <input type="button" value="Reset" onclick="clearForm()">
+
+</form>
+
+<p id="result"></p>
+
+<script>
+
+function myfun() {
+
+    let uname = document.getElementById("pid").value;
+    let email = document.getElementById("eid").value;
+    let mobile = document.getElementById("mid").value;
+    let event = document.getElementById("event").value;
+    let comments = document.getElementById("com").value;
+
+    let rating = document.querySelector('input[name="r"]:checked');
+
+    let count = 0;
+
+    document.getElementById("e1").innerHTML = "";
+    document.getElementById("e2").innerHTML = "";
+    document.getElementById("e3").innerHTML = "";
+    document.getElementById("e4").innerHTML = "";
+    document.getElementById("e5").innerHTML = "";
+    document.getElementById("e6").innerHTML = "";
+
+    document.getElementById("result").innerHTML = "";
+
+    if(uname == "") {
+        document.getElementById("e1").innerHTML = "Please enter your name";
+        count++;
+    }
+
+    if(email == "") {
+        document.getElementById("e2").innerHTML = "Please enter your email";
+        count++;
+    }
+
+    if(mobile == "") {
+        document.getElementById("e3").innerHTML = "Please enter mobile number";
+        count++;
+    }
+
+    if(event == "") {
+        document.getElementById("e4").innerHTML = "Please select event";
+        count++;
+    }
+
+    if(rating == null) {
+        document.getElementById("e5").innerHTML = "Please select rating";
+        count++;
+    }
+
+    if(comments == "") {
+        document.getElementById("e6").innerHTML = "Please enter comments";
+        count++;
+    }
+
+    if(count > 0) {
+        document.getElementById("result").style.color = "red";
+        document.getElementById("result").innerHTML =
+        "You have " + count + " errors. Please fill all fields.";
+    }
+
+    else {
+        document.getElementById("result").style.color = "green";
+        document.getElementById("result").innerHTML =
+        "Thank you for your feedback!";
+    }
+
+}
+
+function clearForm() {
+
+    document.querySelector("form").reset();
+
+    document.getElementById("e1").innerHTML = "";
+    document.getElementById("e2").innerHTML = "";
+    document.getElementById("e3").innerHTML = "";
+    document.getElementById("e4").innerHTML = "";
+    document.getElementById("e5").innerHTML = "";
+    document.getElementById("e6").innerHTML = "";
+
+    document.getElementById("result").innerHTML = "";
+
+}
+
+</script>
+
+</body>
+</html>
